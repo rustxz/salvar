@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public  class EntradaDados {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("Insira o seu nome: ");
+        String nome = scan.nextLine();
+        System.out.println("Insira a idade: ");
+        int idade = scan.nextInt();
+        System.out.println("Insira o peso: ");
+        double peso = scan.nextDouble();
+        System.out.println("Relatorio: ");
+        System.out.println("nome: " + nome);
+        System.out.println("idade: " + idade);
+        System.out.println("peso: " + peso);
+        if (peso > 60){
+            System.out.println("maior que 60");
+        } else if (peso <= 60) {
+            System.out.println("menor ou igual a 60");
+        }
+    }
+}
